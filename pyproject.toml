@@ -1,0 +1,4 @@
+[project]
+name = "rowuz"
+version = "0.1.0"
+description = "rowuz - haversine for geographic coordinates, in Python"
